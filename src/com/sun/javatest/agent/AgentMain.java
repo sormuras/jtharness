@@ -40,7 +40,7 @@ import static com.sun.javatest.agent.Agent.MILLIS_PER_SECOND;
 /**
  * Start an agent, based on command line arguments.
  * No GUI is used.  To create an agent with a GUI, see
- * AgentApplet or AgentFrame.
+ * AgentFrame.
  *
  * @see Agent
  **/

@@ -49,7 +49,6 @@ import java.lang.reflect.Method;
  *
  * @see Agent
  * @see AgentMain
- * @see AgentApplet
  **/
 
 public class AgentFrame extends Frame {

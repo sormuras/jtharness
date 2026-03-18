@@ -355,7 +355,11 @@ harness-variety=Full Bundle
             <compilerarg value="-version"/>
             <compilerarg value="-Xlint:rawtypes"/>
             <compilerarg value="-Xlint:cast"/>
-            <compilerarg value="-Xlint:overrides"/>
+            <compilerarg value="-Xlint:-overrides"/>
+            <compilerarg value="-Xlint:-options"/>
+            <compilerarg value="-Xlint:-deprecation"/>
+            <compilerarg value="-Xlint:-removal"/>
+            <compilerarg value="-Xlint:-unchecked"/>
         </javac>
         <copy todir="${build.classes}">
             <fileset dir="${legal.dir}">

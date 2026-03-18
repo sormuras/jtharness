@@ -26,6 +26,8 @@
  */
 package com.sun.javatest;
 
+import java.lang.reflect.Method;
+
 /**
  * This class should take the hit for all deprecated methods used in this
  * package.
@@ -39,6 +41,12 @@ class Deprecated {
      * @param thread The thread to stop.
      */
     static void invokeThreadStop(Thread thread) {
-        thread.stop();
+        // thread.stop();
+        try {
+            Method method = Thread.class.getMethod("stop");
+            method.invoke(thread);
+        } catch (ReflectiveOperationException exception) {
+            throw new Error(exception);
+        }
     }
 }

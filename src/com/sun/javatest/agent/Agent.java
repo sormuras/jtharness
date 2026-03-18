@@ -49,9 +49,9 @@ import java.util.MissingResourceException;
 import java.util.Vector;
 
 /**
- * The means by which the the harness executes requests on other machines.
- * Agents are typically started by using one of AgentMain, AgentFrame,
- * or AgentApplet. The requests themselves are made from the harness
+ * The means by which the harness executes requests on other machines.
+ * Agents are typically started by using one of AgentMain or AgentFrame.
+ * The requests themselves are made from the harness
  * via AgentManager, or a library class that uses AgentManager.
  *
  * @see AgentManager

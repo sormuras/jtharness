@@ -55,8 +55,8 @@ import java.net.URL;
 import java.util.Vector;
 
 /**
- * A component to monitor the status of a Agent. This is normally displayed
- * in either an {@link AgentFrame} or an {@link AgentApplet}.
+ * A component to monitor the status of an Agent. This is normally displayed
+ * in an {@link AgentFrame}.
  */
 class AgentPanel extends ScrollPane {
     private static final String[] statusCodes =
